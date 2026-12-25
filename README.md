@@ -105,9 +105,12 @@ Biotechnology-Research-Portfolio/
 └── 09_Technical_Documentation/
 ```
 ## 7. Goal
+
 The long-term goal of this portfolio is to develop a deeper understanding of biological systems through the integration of molecular knowledge, experimental evidence, statistical inference, and computational analysis.
 I aim to strengthen my ability to approach biological problems from multiple perspectives, evaluate scientific evidence critically, and develop analytical workflows that contribute to reproducible biomedical research.
 Ultimately, this portfolio represents an ongoing effort to connect biological understanding with quantitative reasoning and computational investigation.
 The goal is not simply to analyse biological data, but to understand the biology behind the patterns that data reveal.
+
 ---
+
 *Biotechnology | Molecular Biology | Computational Research | Biostatistics*
