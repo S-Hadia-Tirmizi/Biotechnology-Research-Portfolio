@@ -102,18 +102,10 @@ The approaches documented in this repository will follow a structured process:
 ## 6. Research Organization
 The repository is organized into thematic sections to maintain clarity, accessibility, and consistency across different research areas.
 ```
+<p align="center">
+  <img src="images/research-divisions.png" width="100%">
+</p>
 
-| S.NO. | Research Division | Scope of Work |
-|:---:|---|---|
-| 1. | **Molecular Biology** | Genetics, DNA analysis, molecular mechanisms |
-| 2. | **Microbiology and Infectious Diseases** | Microbial characterization, virulence, antimicrobial resistance |
-| 3. | **Cancer Biology** | Cancer genomics, gene expression, molecular pathways |
-| 4. | **Bioinformatics** | Sequence analysis, transcriptomics, genomic data |
-| 5. | **Biostatistics and Epidemiology** | Statistical testing, regression, epidemiological analysis |
-| 6. | **Computational Biology** | Biological data processing and computational workflows |
-| 7. | **Data Visualization** | Scientific figures, heatmaps, statistical graphics |
-| 8. | **Research Methods** | Research design, methodology, analytical approaches |
-| 9. | **Technical Documentation** | Tutorials, references, reproducibility |
 ```
 ## 7. Goal
 
