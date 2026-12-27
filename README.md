@@ -102,10 +102,6 @@ The approaches documented in this repository will follow a structured process:
 ## 6. Research Organization
 The repository is organized into thematic sections to maintain clarity, accessibility, and consistency across different research areas.
 
-<h2>
-  <img src="https://img.shields.io/badge/02-RESEARCH%20DIVISIONS-247A78?style=flat-square" />
-</h2>
-
 | S.NO. | Research Division | Scope of Work |
 |:---:|---|---|
 | **1.** | **Molecular Biology** | Genetics, DNA analysis, molecular mechanisms |
