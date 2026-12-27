@@ -1,4 +1,7 @@
-##🔹 # Biotechnology Research Portfolio
+<h2>
+  <img src="https://img.shields.io/badge/01-OBJECTIVE-247A78?style=flat-square" />
+</h2>
+# Biotechnology Research Portfolio
 ## From Biological Questions to Quantitative Evidence:
 **How can we understand complex biological phenomena by connecting molecular mechanisms, experimental evidence, and quantitative analysis?**
 This question lies at the intersection of my interests in biotechnology, molecular biology, microbiology, and computational research.
