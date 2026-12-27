@@ -13,6 +13,7 @@ It aims to document the application of analytical techniques to biological datas
 The broader objective is to bridge the gap between biological observations and quantitative evidence, with an emphasis on understanding the mechanisms and patterns underlying biological processes.
 ## 2. Statistical Methods
 Statistical analysis is fundamental to distinguishing meaningful biological patterns from random variation. This section covers statistical approaches used to analyse experimental, clinical, and biological datasets.
+
 **Descriptive Statistics**
 - Measures of central tendency and dispersion
 - Frequency distributions and prevalence estimation
