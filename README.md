@@ -1,4 +1,4 @@
-# Biotechnology Research Portfolio
+## 🔹 # Biotechnology Research Portfolio
 ## From Biological Questions to Quantitative Evidence:
 **How can we understand complex biological phenomena by connecting molecular mechanisms, experimental evidence, and quantitative analysis?**
 This question lies at the intersection of my interests in biotechnology, molecular biology, microbiology, and computational research.
@@ -18,6 +18,7 @@ Statistical analysis is fundamental to distinguishing meaningful biological patt
 - Measures of central tendency and dispersion
 - Frequency distributions and prevalence estimation
 - Data summarization and exploratory analysis
+
 **Statistical Inference**
 - Normality assessment
 - Independent and paired comparisons
@@ -26,11 +27,13 @@ Statistical analysis is fundamental to distinguishing meaningful biological patt
 - Welch's ANOVA
 - Kruskal–Wallis test
 - Post-hoc multiple comparisons
+
 **Association and Regression**
 - Pearson and Spearman correlation
 - Linear regression
 - Logistic regression
 - Multivariable statistical modelling
+
 **Advanced Statistical Analysis**
 - Effect-size estimation
 - Confidence intervals
@@ -38,19 +41,24 @@ Statistical analysis is fundamental to distinguishing meaningful biological patt
 - Survival analysis
 - Kaplan–Meier estimation
 - Cox proportional hazards regression
+
 ## 3. Tools and Technologies
 The computational component of this portfolio focuses on programming environments, statistical software, and bioinformatics resources used in biological data analysis.
+
 **Programming and Statistical Computing**
 - R and RStudio
 - Python
 - SPSS
+
 **Research and Reproducibility**
 - Git and GitHub
 - Markdown documentation
 - Reproducible analytical workflows
+
 ## 4. Research Projects
 This section will contain independently documented research projects and computational investigations across different areas of biological and biomedical science.
 Rather than focusing on a single biological discipline, the projects will explore different research questions through experimental evidence, statistical analysis, and computational approaches.
+
 **Areas of exploration include:**
 - Molecular biology and genetic analysis
 - Microbial characterization and antimicrobial resistance
@@ -59,27 +67,38 @@ Rather than focusing on a single biological discipline, the projects will explor
 - Biological data integration
 - Statistical analysis of biomedical datasets
 - Computational investigation of disease-associated mechanisms
+
 ## 5. Research Methods and Computational Approaches
 The development of a reliable research workflow begins with defining a biological question and selecting an appropriate analytical strategy.
 The approaches documented in this repository will follow a structured process:
+
 1. **Research Question Development:**
    Defining the biological problem and identifying the relevant scientific context.
+
 2. **Literature Review:** 
    Examining existing evidence and identifying knowledge gaps.
+
 3. **Data Acquisition:**
    Obtaining experimental, clinical, molecular, or publicly available biological datasets.
+
 4. **Data Preprocessing:**
    Assessing data quality, handling missing observations, and preparing datasets for analysis.
+
 5. **Exploratory Analysis:**
    Identifying distributions, trends, relationships, and potential patterns.
+
 6. **Statistical and Computational Analysis:**
    Applying appropriate statistical tests, computational methods, and bioinformatics workflows.
+
 7. **Visualization:**
    Communicating analytical findings through scientific figures, plots, and tables.
+
 8. **Biological Interpretation:**
    Connecting quantitative findings with established biological mechanisms and scientific literature.
+
 9. **Reproducibility:** 
     Documenting analytical decisions, software dependencies, and computational procedures.
+
 ## 6. Research Organization
 The repository is organized into thematic sections to maintain clarity, accessibility, and consistency across different research areas.
 ```
