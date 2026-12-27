@@ -1,4 +1,4 @@
-## 🔹 # Biotechnology Research Portfolio
+##🔹 # Biotechnology Research Portfolio
 ## From Biological Questions to Quantitative Evidence:
 **How can we understand complex biological phenomena by connecting molecular mechanisms, experimental evidence, and quantitative analysis?**
 This question lies at the intersection of my interests in biotechnology, molecular biology, microbiology, and computational research.
