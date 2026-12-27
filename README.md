@@ -102,9 +102,7 @@ The approaches documented in this repository will follow a structured process:
 ## 6. Research Organization
 The repository is organized into thematic sections to maintain clarity, accessibility, and consistency across different research areas.
 ```
-<p align="center">
-  <img src="./images/research-divisions.png" width="100%" alt="Research Divisions">
-</p>
+![Research Divisions](./images/research-divisions.png)
 
 ```
 ## 7. Goal
