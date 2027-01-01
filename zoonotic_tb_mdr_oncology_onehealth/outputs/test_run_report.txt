@@ -1,0 +1,21 @@
+==============================================================================
+ZOONOTIC TB / MDR-TB / ONCOLOGY ONE HEALTH — AUTOMATED TEST SUITE
+Timestamp : 2027-01-01 21:31:52 PKT | R 4.6.2
+==============================================================================
+
+[PASS] Parameter validation rejects invalid inputs          (0.02s) | 4/4 invalid inputs rejected
+[PASS] 13x13 NGM R0 monotonicity (zero/base/vacc/dx)        (0.06s) | zero=0.00, base=1.944, cattle_vac=1.669, dx+milk=1.214
+[PASS] Disease-free equilibrium invariance (ODE & Stoch)    (0.64s) | max ODE=0.0e+00, max Stoch=0.0e+00
+[PASS] ODE 21-compartment conservation audit (5 years)      (1.38s) | 34/34 PASS, max_res=4.89e-11
+[PASS] ODE audit under Integrated One Health TB package     (1.30s) | 34/34 PASS, max_res=5.86e-11
+[PASS] Stochastic exact integer conservation (8 reps)       (1.09s) | 280/280 PASS, max_res=7.99e-14
+[PASS] Stochastic seed reproducibility (bitwise exact)      (0.25s) | identical trajectories
+[PASS] Cancer/IS stratum exhibits elevated TB & mortality   (1.28s) | incidence RR=4.12x (13785 vs 3345 per 100k)
+[PASS] Oncology-targeted TPT cuts Cancer/IS TB deaths       (2.55s) | Cancer/IS deaths -54.4% (74.7 vs 163.9)
+[PASS] Integrated One Health TB dominates Status Quo        (2.57s) | cases -49.0%, MDR -75.3%, deaths 101.5 vs 465.5
+[PASS] Stochastic mean converges to deterministic ODE       (3.00s) | cum_inc NRMSE=0.0062, r=1.0000
+[PASS] Zero MDR seed & selection yields zero MDR-TB         (0.35s) | max MDR state=0.0e+00
+
+------------------------------------------------------------------------------
+SUMMARY: 12 / 12 tests PASSED | 0 FAILED | Total time: 14.46s
+------------------------------------------------------------------------------

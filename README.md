@@ -69,7 +69,7 @@ Rather than focusing on a single biological discipline, the projects will explor
 - Computational investigation of disease-associated mechanisms
 
 ### Featured Projects (`infectious-disease` branch)
-- **[One Health Zoonotic Spillover & Climate-Driven AMR Modeling Framework](onehealth_zoonotic_amr_model/README.md)** *(R)* — Dual-engine deterministic RK4 ODE and stochastic multinomial SEIR–AMR–Environment model with exact Next-Generation Matrix `R0`, climate warming scenarios (`+0.0/+1.5/+3.0 °C`), 6-strategy One Health policy & economic evaluation, LHS-PRCC global sensitivity analysis, and automated conservation verification (`11/11` passing tests).
+- **[Zoonotic Tuberculosis (*M. bovis* / MTBC), MDR-TB & Oncology Vulnerability — One Health Framework](zoonotic_tb_mdr_oncology_onehealth/README.md)** *(R)* — Flagship 21-compartment One Health model uniting **tuberculosis**, **microbiology/MDR-TB**, **dairy/livestock residual infection (`L_A`)**, and **cancer/immunosuppression vulnerability** (`4.1×` disparity, targeted TPT analysis), with exact `13×13` Next-Generation Matrix `R0`, LHS-PRCC sensitivity analysis, and automated conservation verification (`12/12` passing tests).
 - **[Infectious Disease Epidemiology & Surveillance Analysis](Infecious_Disease_IDOH)** *(Python)* — Exploratory multi-region incidence, CFR, positivity, chi-square testing, and temporal trend analysis.
 
 ## 5. Research Methods and Computational Approaches
