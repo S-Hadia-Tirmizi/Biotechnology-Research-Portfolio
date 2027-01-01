@@ -1,0 +1,21 @@
+==============================================================================
+ONE HEALTH SEIR-AMR-ENVIRONMENT MODEL — AUTOMATED TEST SUITE
+Timestamp : 2027-01-01 21:07:42 PKT
+R Version : R version 4.6.2 (2026-10-29)
+==============================================================================
+
+[PASS] Parameter validation rejects invalid bounds          (0.01s) | 4/4 invalid inputs rejected
+[PASS] NGM R0 responds monotonically to climate & vaccines  (0.03s) | zero=0.00, base=1.488, +3C=1.625, vacc=0.624
+[PASS] Disease-free equilibrium invariance (ODE & Stoch)    (0.32s) | max ODE=0.0e+00, max Stoch=0.0e+00
+[PASS] ODE mass-balance & invariant audit (730 days)        (0.64s) | 24/24 checks passed, max_residual=6.68e-11
+[PASS] ODE audit under +3C warming & One Health package     (0.59s) | 24/24 checks passed, max_residual=5.54e-11
+[PASS] Stochastic exact integer conservation (10 reps)      (0.40s) | 250/250 checks passed, max_residual=8.53e-14
+[PASS] Stochastic seed reproducibility (bitwise exact)      (0.07s) | identical trajectories
+[PASS] Zero AMR selection & seed produces zero AMR cases    (0.16s) | max resistant state=0.00e+00
+[PASS] Integrated One Health dominates Status Quo           (0.81s) | cases reduced 92.9%, deaths 42.6 vs 876.1
+[PASS] Stochastic mean agrees with deterministic ODE        (1.62s) | cum_inc NRMSE=0.0629, r=0.9999
+[PASS] LHS-PRCC sensitivity shape & biological signs        (9.00s) | PRCC(beta_AH->cases)=0.52, PRCC(fitness_cost->AMR)=-0.92
+
+------------------------------------------------------------------------------
+SUMMARY: 11 / 11 tests PASSED | 0 FAILED | Total time: 13.63s
+------------------------------------------------------------------------------
